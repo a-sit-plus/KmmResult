@@ -1,5 +1,7 @@
 # Changelog
 
+## NEXT
+
 ## 2.0.0
 - Kotlin 2.4.20
 - Kotest 6.1.4
