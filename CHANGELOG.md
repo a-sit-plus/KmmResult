@@ -90,6 +90,7 @@
 ## NEXT
 - Kotlin 2.4.20
 - Kotest 6.1.4
+- Correctly annotate throws
 - Deprecate `map` in favor of `mapCatching`
 - Add safeguards to `mapCatching` to prevent `Unit` auto-deduction
 - Add some additional test shorthands
